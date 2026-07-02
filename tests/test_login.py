@@ -23,3 +23,4 @@ class Test_hrm_login:
             s_status="Enabled"
         )
         time.sleep(3)
+        print("program ended")
